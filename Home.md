@@ -22,6 +22,9 @@ Docker TensorFlowイメージの実行：
 ```
 docker run -it -p 8888:8888 tensorflow/tensorflow
 ```
-あなたのログインJupyterログイントークンでURLを端末からコピーし、ウェブブラウザでページにアクセスできた場合は、DockerとTensorFlowが正しくインストールされています。
+
+![](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181025161327309.png)
+
+JupyterログイントークンでURLを端末からコピーし、ウェブブラウザでページにアクセスできた場合は、DockerとTensorFlowが正しくインストールされています。
 
 ## Getting the TensorFlow Tutorials
