@@ -90,12 +90,13 @@ docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorf
 #!/bin/bash
 docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
 ```
-'start-tensorflow.sh'として保存して実行します。  
+'start-tensorflow.sh'として保存して実行します。 
+
 実行権限を付与します。  
-｀｀｀
+```
 chmod +x start-tensorflow.sh
 ```
-スクリプトを実行します
+スクリプトを実行します。
 ```
 ./start-tensorflow.sh
 ```
