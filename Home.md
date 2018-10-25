@@ -60,19 +60,28 @@ JupyterログイントークンでURLを端末からコピーし、ウェブブ�
 ## Getting the TensorFlow Tutorials
 * TensorFlowチュートリアルの入手　　
 
-注意：このチュートリアルでは、 deepcars repoをホームディレクトリに複製しています。好きな場所に置くことができますが、残りのチュートリアルでは、
+注意：このチュートリアルでは、 deepcars repoをホームディレクトリに複製しています。
+好きな場所に置くことができますが、以下のチュートリアルでは、  
 ```
 deepcars
 ```
-* githubレポをクローンする `git clone https://github.com/lexfridman/deepcars`  
-* ターミナルを開く
-* TensorFlowドッカーimageを実行し、ノートブックをマウントします。
+に置きます。　　
+
+* githubレポをクローンする `git clone https://github.com/lexfridman/deepcars` 　  
+
+* ターミナルを開く  
+
+* TensorFlowドッカーimageを実行し、ノートブックをマウントします。  
+
 ```
 docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
 ```
-ブラウザで、端末のDockerが提供するURLに移動します。　　
-チュートリアル用のノートブックが使用可能であることを確認します。　　
-（最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。　　
+ブラウザで、端末のDockerが提供するURLに移動します。 
+ 　　
+チュートリアル用のノートブックが使用可能であることを確認します。  
+　　
+（最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。 
+ 　　
 ブラウザで、Deepcarsのノートブックにアクセスできたならば、すべてが機能しているはずです。　　
 
 `注意：Dockerイメージを実行するコマンドを追加し、ノートブックをスクリプトにマウントして簡単に実行することをお勧めします。  
