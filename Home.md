@@ -74,7 +74,7 @@ deepcars
 * TensorFlowドッカーimageを実行し、ノートブックをマウントします。  
 
 ```
-docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
+docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars:/notebooks tensorflow/tensorflow
 ```
 ブラウザで、端末のDockerが提供するURLに移動します。  
 
@@ -89,7 +89,7 @@ docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorf
 テキストエディタを開いて以下の行に貼り付けて、    
 ```
 #!/bin/bash
-docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
+docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars:/notebooks tensorflow/tensorflow
 ```
 'start-tensorflow.sh'として保存して実行します。 
 
