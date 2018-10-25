@@ -77,7 +77,7 @@ deepcars
 docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
 ```
 ブラウザで、端末のDockerが提供するURLに移動します。  
- 　　
+
 チュートリアル用のノートブックが使用可能であることを確認します。  
 
 最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。  
