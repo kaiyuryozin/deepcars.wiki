@@ -1,5 +1,3 @@
 Welcome to the deepcars wiki!
-
-
-deepcars
-Course website: http://cars.mit.edu
+# Setting Up Docker and TensorFlow for Linux
+## Installing Docker
