@@ -75,13 +75,14 @@ docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorf
 （最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。　　
 ブラウザで、Deepcarsのノートブックにアクセスできたならば、すべてが機能しているはずです。　　
 
-`注意：Dockerイメージを実行するコマンドを追加し、ノートブックをスクリプトにマウントして簡単に実行することをお勧めします。お気に入りのテキストエディタを開いて以下の行に貼り付けて、  
+`注意：Dockerイメージを実行するコマンドを追加し、ノートブックをスクリプトにマウントして簡単に実行することをお勧めします。  
+テキストエディタを開いて以下の行に貼り付けて、    
 ```
 #!/bin/bash
 docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
 ```
-'start-tensorflow.sh'として保存して実行します。
-実行権限を付与します。
+'start-tensorflow.sh'として保存して実行します。  
+実行権限を付与します。  
 ｀｀｀
 chmod +x start-tensorflow.sh
 ```
