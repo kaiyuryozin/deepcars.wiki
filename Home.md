@@ -58,42 +58,34 @@ docker run -it -p 8888:8888 tensorflow/tensorflow
 JupyterログイントークンでURLを端末からコピーし、ウェブブラウザでページにアクセスできた場合は、DockerとTensorFlowが正しくインストールされています。
 
 ## Getting the TensorFlow Tutorials
-TensorFlowチュートリアルの入手
-注意：このチュートリアルでは、ディープカーレポをホームディレクトリに複製しています。好きな場所に置くことができますが、残りのチュートリアルでは、
+* TensorFlowチュートリアルの入手　　
 
+注意：このチュートリアルでは、 deepcars repoをホームディレクトリに複製しています。好きな場所に置くことができますが、残りのチュートリアルでは、
+```
+deepcars
+```
+* githubレポをクローンする `git clone https://github.com/lexfridman/deepcars`  
+* ターミナルを開く
+* TensorFlowドッカーimageを実行し、ノートブックをマウントします。
+```
+docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
+```
+ブラウザで、端末のDockerが提供するURLに移動します。　　
+チュートリアル用のノートブックが使用可能であることを確認します。　　
+（最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。　　
+ブラウザで、Deepcarsのノートブックにアクセスできたならば、すべてが機能しているはずです。　　
 
-〜/ deepcars-master
-1
-〜/ deepcars-master
-githubレポをクローンするhttps://github.com/lexfridman/deepcars
-ターミナルを開く
-TensorFlowドッカー画像を実行し、ノートブックをマウントします。
-
-docker run -it -p 8888：8888 -p 6006：6006 -v〜/ deepcars-master：/ notebooksテンソルフロー/テンソルフロー
-1
-docker run -it -p 8888：8888 -p 6006：6006 -v〜/ deepcars-master：/ notebooksテンソルフロー/テンソルフロー
-ブラウザで、端末のDockerが提供するURLに移動します
-チュートリアル用のノートブックが使用可能であることを確認します（最初のノートブックとして '1_python_perceptron.ipynb'が表示されます）。
-おめでとう！あなたのブラウザの中からDeepcarsのノートブックにアクセスできたならば、すべてが機能しているはずです！
-
-注意：Dockerイメージを実行するコマンドを追加し、ノートブックをスクリプトにマウントして簡単に実行することをお勧めします。お気に入りのテキストエディタを開いて行に貼り付けるだけです
-
-
-＃！/ bin / bash
-docker run -it -p 8888：8888 -p 6006：6006 -v〜/ deepcars-master：/ notebooksテンソルフロー/テンソルフロー
-1
-2
-＃！/ bin / bash
-docker run -it -p 8888：8888 -p 6006：6006 -v〜/ deepcars-master：/ notebooksテンソルフロー/テンソルフロー
-スクリプトを 'start-tensorflow.sh'として保存して実行します。
-
-
-chmod + x start-tensorflow.sh
-1
-chmod + x start-tensorflow.sh
-次に、スクリプトを実行します
-
-
+`注意：Dockerイメージを実行するコマンドを追加し、ノートブックをスクリプトにマウントして簡単に実行することをお勧めします。お気に入りのテキストエディタを開いて以下の行に貼り付けて、  
+```
+#!/bin/bash
+docker run -it -p 8888:8888 -p 6006:6006 -v ~/deepcars-master:/notebooks tensorflow/tensorflow
+```
+'start-tensorflow.sh'として保存して実行します。
+実行権限を付与します。
+｀｀｀
+chmod +x start-tensorflow.sh
+```
+スクリプトを実行します
+```
 ./start-tensorflow.sh
-1
-./start-tensorflow.sh
+```
